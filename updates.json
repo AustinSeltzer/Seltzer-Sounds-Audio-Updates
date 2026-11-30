@@ -21,10 +21,10 @@
     "notes": ""
   },
   "measure-of-power": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "url": "https://github.com/AustinSeltzer/measure-of-power-releases/releases/latest",
-    "zip": "https://github.com/AustinSeltzer/measure-of-power-releases/releases/download/v1.1.0/Measure-Of-Power-1.1.0.zip",
-    "sha256": "42e339ec2c86d3d5983bd08dfb8665f50f3ac9aa144b95b3247770fa8f4b40c9",
+    "zip": "https://github.com/AustinSeltzer/measure-of-power-releases/releases/download/v1.1.1/Measure-Of-Power-1.1.1.zip",
+    "sha256": "1dd8ff50d00a454cf09b634f7b5d2849c10d7a24df27df3e292a0ddb3f35ca17",
     "notes": ""
   },
   "weight-of-presence": {
