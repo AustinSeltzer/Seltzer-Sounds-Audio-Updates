@@ -28,10 +28,10 @@
     "notes": ""
   },
   "weight-of-presence": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "url": "https://github.com/AustinSeltzer/weight-of-presence-releases/releases/latest",
-    "zip": "https://github.com/AustinSeltzer/weight-of-presence-releases/releases/download/v1.0.0/Weight-Of-Presence-1.0.0.zip",
-    "sha256": "77ec341647a1c3e1759f08a47a9eb075a15e0c92ebfcce0e8a689f1490552fb3",
+    "zip": "https://github.com/AustinSeltzer/weight-of-presence-releases/releases/download/v1.0.1/Weight-Of-Presence-1.0.1.zip",
+    "sha256": "6432b5a088415a02ad4201869b6474dec389be30ab1bf0eb749219c205d747b2",
     "notes": ""
   },
   "seltzer-sounds-server-drive": {
