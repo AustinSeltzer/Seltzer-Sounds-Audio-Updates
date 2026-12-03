@@ -1,9 +1,9 @@
 {
   "bounce-sorter": {
-    "version": "1.1.22",
+    "version": "1.1.23",
     "url": "https://github.com/AustinSeltzer/bounce-sorter-releases/releases/latest",
-    "zip": "https://github.com/AustinSeltzer/bounce-sorter-releases/releases/download/v1.1.22/Seltzer-Sounds-Bounce-Sorter-1.1.22.zip",
-    "sha256": "df5958f60d42b97ea0383c87d4e9b77219fb62db6f3f13b03be614c0ff64acc2",
+    "zip": "https://github.com/AustinSeltzer/bounce-sorter-releases/releases/download/v1.1.23/Seltzer-Sounds-Bounce-Sorter-1.1.23.zip",
+    "sha256": "8e11edf4e7603f5b994a6f013e15fdf1280f7b03f98315aace40793d32d3a402",
     "notes": ""
   },
   "mastering-suite": {
